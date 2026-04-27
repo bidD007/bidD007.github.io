@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RoboArena Sprint Blog</title>
+</head>
+<body>
+
+  <h1>🚀 RoboArena Sprint Reports</h1>
+
+  <h2>Sprint 1</h2>
+
+  <p>
+    In diesem Sprint haben wir unser GitHub Repository eingerichtet,
+    die Teamstruktur erstellt und erste Entwicklungsumgebung vorbereitet.
+  </p>
+
+  <h3>Wichtige Ergebnisse:</h3>
+  <ul>
+    <li>GitHub Repo erstellt & verbunden</li>
+    <li>SSH Zugang eingerichtet</li>
+    <li>VS Code Setup abgeschlossen</li>
+    <li>Erster Pull Request Workflow getestet</li>
+  </ul>
+
+  <h3>Beispiel Screenshots:</h3>
+  <p>(Hier später Bilder einfügen)</p>
+
+</body>
+</html>
